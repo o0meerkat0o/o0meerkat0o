@@ -16,7 +16,7 @@
 
 - **Cornell Electric Vehicles (Telemetry):** low-level drivers and tooling for CAN-FD communication and a live dashboard
 - **Undergraduate research (CoMSAIL):** machine learning and information-theory projects at Cornell's CoMSAIL lab
-- **Computer vision (Entomological Data Science Lab):** an image classifier for Monarch butterfly life stages
+- **Computer vision (Entomological Data Science Lab):** an image classifier for butterfly life stages
 
 ### Tools I use
 
